@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif';
+}
+
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient( to left, #089e9e, #6ed1ce, #12aaa5);
+  color: #fff;
+
+}
+
+.sidebar {
+  width: 250px;
+  background: linear-gradient(to bottom,  #12aaa5, #4cdfda, #12aaa5);
+  padding: 20px;
+  border-right: 2px solid rgba(255,255,255,0.1);
+}
+
+.sidebar h2 {
+  margin-bottom: 25px;
+  padding: 5px;
+  background: linear-gradient( to bottom, #12aaa5, #12aaa5);
+  border-radius: 11%;
+  box-shadow: 0px 1px 3px rgba(132, 131, 132, 0.735);
+  transition: all ease-in-out .35s;
+
+}
+
+.sidebar h2:hover{
+  box-shadow: 0px 1px 1px rgba(231, 239, 241, 0.735);
+  scale: 1.1;
+  cursor: grab;
+
+
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  padding: 15px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar ul li:hover {
+  /* background: rgba(255,255,255,0.2); */
+  background: linear-gradient( to bottom, #35ded9, #60bbe1);
+  border-radius: 11%;
+  box-shadow: 1px -1px 3px rgba(78, 93, 98, 0.735);
+  border: none;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 24px;
+  transition: all ease-in-out 1s;
+  cursor:wait;
+}
+
+header h1:hover{
+    color: yellow;
+}
+
+header .btn {
+  padding: 13px 14px;
+  background: linear-gradient( to top, #739b9b, #5ab5b5, hsl(179, 85%, 33%));
+  box-shadow: -2px -1px 1px  #e0f1f6bb;
+  border-radius: 30%;
+  border: none;
+  cursor: pointer;
+  font: 16px bolder;
+  transition:  ease-in-out .4s;
+  color: #f5f8f9bb;
+
+}
+
+header .btn:hover {
+  transform: scale(.9);
+  box-shadow: 0.1px 0px 1px rgba(245, 248, 249, 0.735);
+  color: #a4f13fbb;
+
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  padding: 10px;
+  border-radius: 155px;
+  box-shadow: 0px -11px 3px rgba(245, 248, 249, 0.735);
+  text-align: center;
+  transition: ease-in-out 0.5s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  /* box-shadow: 0.1px -1px 3px rgba(245, 248, 249, 0.735); */
+  box-shadow: 1px -1px 0.3px rgba(120, 193, 218, 0.735);
+
+}
+
+.card1 {
+  background: linear-gradient( to bottom, #6fcdee, #2b6076);
+}
+
+.card2 {
+  background: linear-gradient( to bottom, #b9b6b6, #c52a41);
+  box-shadow: 0px -11px 3px rgba(246, 242, 243, 0.735);
+
+
+}
+
+.card3 {
+  background: linear-gradient( to bottom,#bdc6c6, #04662a);
+}
+
+.card4 {
+  background: linear-gradient( to bottom, #e3c4bc, #b17a0b);
+
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.tasks {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 35px;
+  background: linear-gradient( to top, #739b9b, #5ab5b5, hsl(179, 85%, 33%));
+  box-shadow: 2px 1px 3px  #e0f1f6bb;
+}
+
+.tasks h2 {
+  margin-bottom: 15px;
+}
+
+.tasks ul {
+  list-style: none;
+}
+
+.tasks ul li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+
+/* ============================================= mobile screen ======================================= */
+
+/* شاشة الجوال */
+@media (max-width: 600px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr; /* كل بطاقة تأخذ كامل العرض */
+    gap: 15px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  header .btn {
+    width: 24%;
+    text-align: center;
+  }
+
+  .tasks {
+    padding: 15px;
+    border-radius: 20px;
+  }
+}
+
+/* شاشة متوسطة (تابلت) */
+@media (min-width: 601px) and (max-width: 992px) {
+  body {
+    flex-direction: row;
+  }
+
+  .sidebar {
+    width: 200px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  header .btn {
+    width: 50%;
+  }
+}

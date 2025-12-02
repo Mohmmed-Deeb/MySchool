@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة المدير</title>
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+ <a href="index.html" class="back-home">&#8592;  العودة للصفحة الرئيسية</a>
+
+<div class="admin-container">
+    <aside class="sidebar">
+        <h2>لوحة المدير</h2>
+        <button class="toggle-btn" data-target="teachers">قائمة المدرسين</button>
+        <button class="toggle-btn" data-target="students">طلاب المدرسين</button>
+        <button class="toggle-btn" data-target="tests">الاختبارات والمراجعة</button>
+        <button class="toggle-btn" data-target="student-eval">تقييم الطلاب</button>
+        <button class="toggle-btn" data-target="teacher-eval">تقييم المدرسين</button>
+    </aside>
+
+    <main class="content">
+        <section id="teachers" class="section">
+            <h3>قائمة المدرسين</h3>
+            <ul>
+                <li>أحمد محمد</li>
+                <li>سارة علي</li>
+                <li>خالد حسن</li>
+            </ul>
+        </section>
+
+        <section id="students" class="section">
+            <h3>طلاب المدرسين</h3>
+            <ul>
+                <li>طالب 1</li>
+                <li>طالب 2</li>
+                <li>طالب 3</li>
+            </ul>
+        </section>
+
+        <section id="tests" class="section">
+            <h3>الاختبارات والمراجعة</h3>
+            <p>تفاصيل الاختبارات قيد الإعداد...</p>
+        </section>
+
+        <section id="student-eval" class="section">
+            <h3>تقييم الطلاب</h3>
+            <p>إدخال تقييم الطلاب...</p>
+        </section>
+
+        <section id="teacher-eval" class="section">
+            <h3>تقييم المدرسين</h3>
+            <p>إدخال تقييم المدرسين...</p>
+        </section>
+    </main>
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

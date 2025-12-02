@@ -1,0 +1,269 @@
+body {
+    direction: rtl;
+    font-family: 'Tajawal', sans-serif;
+    background: linear-gradient(  34deg, #fe58cf, #6ed1ce, #7d0d5d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: #f5e7cf;
+    padding: 30px 40px;
+    border-radius: 25px;
+    box-shadow: 1px 5px 3px rgba(0,0,0,0.3);
+    width: 350px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 25px;
+    color: #4a3928;
+}
+
+label {
+    display: block;
+    text-align: right;
+    margin-bottom: 5px;
+    color: #4a3928;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #c1b49a;
+    margin-bottom: 20px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #9c8865;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    background: #4a3928;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6b543c;
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #4a3928;
+}
+
+
+/* ========================== back to index page ========================== */
+
+.back-home {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 200px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+    z-index: 1000;
+    background: linear-gradient( 25deg, #6fcdee, #19475b);
+    box-shadow: -2px -2px 1px rgba(120, 193, 218, 0.735);
+    border-radius: 45px;
+    border: none;
+    cursor: pointer;
+    font: 16px bolder;
+    transition:  ease-in-out .4s;
+    color: #caf776bb;
+}
+
+.back-home:hover {
+    transform: scale(1.1);
+    box-shadow: 1px -1px 0.3px rgba(120, 193, 218, 0.735);
+
+    
+}
+
+
+
+/* ================================= Start Admine Page ================================== */
+.admin-container {
+    display: flex;
+    width: 95%;
+    max-width: 1200px;
+    margin-top: 80px;
+    gap: 25px;
+}
+
+.sidebar {
+    flex: 0 0 220px;
+    background: linear-gradient( -35deg, #19475b, #6fcdee, #19475b);
+    padding: 30px 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: #36045c;
+    box-shadow: -2px 2px 1px rgba(35, 112, 137, 0.735);
+;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.toggle-btn {
+    background: linear-gradient( -35deg, #19475b, #3887a4, #19475b);
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    text-align: right;
+    box-shadow: 2px 1px 1px rgba(55, 58, 30, 0.921);
+
+}
+.toggle-btn:hover {
+    background: linear-gradient( -35deg, #19475b, #6fcdee, #19475b);
+    box-shadow: 2px 1px 1px rgba(90, 94, 64, 0.558);
+
+
+    transform: scale(1.05);
+}
+
+.content {
+    flex: 1;
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* =================== ستارة الانزلاق =================== */
+.section {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    margin-bottom: 0;
+    transition: max-height 0.7s cubic-bezier(0.77,0,0.175,1), opacity 0.5s ease, margin 0.5s ease;
+}
+
+.section.active {
+    max-height: 800px; /* اضبط حسب المحتوى */
+    opacity: 1;
+    margin-bottom: 20px;
+}
+.section.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== عناوين الأقسام ===== */
+.section h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #8b5e3c;
+    border-bottom: 2px solid #f0e5d6;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* القوائم */
+.section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section ul li {
+    background: #f4ece0;
+    padding: 10px 15px;
+    border-radius: 12px;
+    box-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+.section ul li:hover {
+    background: #e8d6c3;
+    transform: translateX(5px);
+}
+
+/* الفقرات */
+.section p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #5b4635;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .admin-container {
+        flex-direction: column;
+        margin-top: 120px;
+    }
+    .sidebar {
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 20px;
+        border-radius: 15px;
+        flex-wrap: wrap;
+    }
+    .toggle-btn {
+        font-size: 14px;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+}
+/* ================================= End Admine Page ================================== */
+
+/* ================================= Start Tube Tag ================================== */
+
+
+.tube-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px; /* المسافة بين الفيديوهات */
+  padding: 20px;
+}
+
+.tubenv {
+  width: 100%;
+  aspect-ratio: 16/9; /* يحافظ على نسبة الفيديو */
+  border-radius: 10px; /* حواف دائرية لطيفة */
+  box-shadow: 1px 2px 1px rgba(225, 252, 126, 0.3); /* تأثير ظل خفيف */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tubenv:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 2px rgba(0,0,0,0.5);
+}
+
+
+/* ================================= End Tube Tag ================================== */

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة المدرس</title>
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<a href="index.html" class="back-home">&#8592; العودة للصفحة الرئيسية</a>
+
+<div class="admin-container">
+
+    <!-- الشريط الجانبي -->
+    <aside class="sidebar">
+        <h2>لوحة المدرس</h2>
+
+        <button class="toggle-btn" data-target="my-students">طلابي</button>
+        <button class="toggle-btn" data-target="homework">الواجبات</button>
+        <button class="toggle-btn" data-target="grades">درجات الطلاب</button>
+        <button class="toggle-btn" data-target="reviews">المراجعات</button>
+        <button class="toggle-btn" data-target="teacher-report">تقرير المدرس</button>
+    </aside>
+
+    <!-- المحتوى -->
+    <main class="content">
+
+        <section id="my-students" class="section">
+            <h3>طلابي</h3>
+            <ul>
+                <li>محمد عبد الله</li>
+                <li>سارة خالد</li>
+                <li>أحمد رامي</li>
+            </ul>
+        </section>
+
+        <section id="homework" class="section">
+            <h3>الواجبات</h3>
+            <p>رفع الواجبات وإرسالها للطلاب.</p>
+        </section>
+
+        <section id="grades" class="section">
+            <h3>درجات الطلاب</h3>
+            <p>إدخال وتعديل درجات الطلاب.</p>
+        </section>
+
+        <section id="reviews" class="section">
+            <h3>المراجعات</h3>
+            <p>إدارة جلسات المراجعة.</p>
+        </section>
+
+        <section id="teacher-report" class="section">
+            <h3>تقرير المدرس</h3>
+            <p>عرض تقرير المدرس الأسبوعي.</p>
+        </section>
+
+    </main>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

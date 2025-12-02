@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول</title>
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<a href="index.html" class="back-home">&#8592; العودة للصفحة الرئيسية</a>
+
+<div class="login-container">
+    <h2>تسجيل الدخول</h2>
+
+    <form id="loginForm">
+        <label>اسم المستخدم</label>
+        <input type="text" id="username" placeholder="أدخل اسم المستخدم" required>
+
+        <label>كلمة المرور</label>
+        <input type="password" id="password" placeholder="أدخل كلمة المرور" required>
+
+        <button type="button" id="loginBtn">تسجيل الدخول</button>
+    </form>
+
+    <p class="note">يرجى إدخال البيانات للمتابعة</p>
+    <p id="msg" style="color:red; margin-top:10px;"></p>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

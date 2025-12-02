@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة الطالب</title>
+<link rel="stylesheet" href="login.css"> <!-- نفس ملف CSS -->
+</head>
+<body>
+
+<a href="index.html" class="back-home">&#8592; العودة للصفحة الرئيسية</a>
+
+<div class="admin-container">
+
+    <!-- الشريط الجانبي -->
+    <aside class="sidebar">
+        <h2>لوحة الطالب</h2>
+
+        <button class="toggle-btn" data-target="my-info">معلوماتي</button>
+        <button class="toggle-btn" data-target="my-homework">واجباتي</button>
+        <button class="toggle-btn" data-target="my-grades">درجاتي</button>
+        <button class="toggle-btn" data-target="my-reviews">جلسات المراجعة</button>
+        <button class="toggle-btn" data-target="messages">الرسائل والتنبيهات</button>
+    </aside>
+
+    <!-- المحتوى -->
+    <main class="content">
+
+        <section id="my-info" class="section">
+            <h3>معلوماتي</h3>
+            <ul>
+                <li>الاسم: الطالب محمد علي</li>
+                <li>الصف: التاسع</li>
+                <li>الشعبة: أ</li>
+            </ul>
+        </section>
+
+        <section id="my-homework" class="section">
+            <h3>واجباتي</h3>
+            <p>عرض الواجبات المطلوبة من الطالب.</p>
+        </section>
+
+        <section id="my-grades" class="section">
+            <h3>درجاتي</h3>
+            <p>عرض درجات المواد المختلفة.</p>
+        </section>
+
+        <section id="my-reviews" class="section">
+            <h3>جلسات المراجعة</h3>
+            <p>مواعيد جلسات المراجعة القادمة.</p>
+        </section>
+
+        <section id="messages" class="section">
+            <h3>الرسائل والتنبيهات</h3>
+            <p>عرض رسائل الإدارة والمدرسين.</p>
+        </section>
+
+    </main>
+</div>
+
+<script src="login.js"></script> <!-- نفس السكربت المشترك -->
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة ولي الأمر</title>
+<link rel="stylesheet" href="login.css"> <!-- نفس ملف CSS -->
+</head>
+<body>
+
+<a href="index.html" class="back-home">&#8592; العودة للصفحة الرئيسية</a>
+
+<div class="admin-container">
+
+    <!-- الشريط الجانبي -->
+    <aside class="sidebar">
+        <h2>لوحة ولي الأمر</h2>
+
+        <button class="toggle-btn" data-target="my-children">أولادي</button>
+        <button class="toggle-btn" data-target="child-grades">درجات الطلاب</button>
+        <button class="toggle-btn" data-target="child-homework">الواجبات</button>
+        <button class="toggle-btn" data-target="child-reviews">جلسات المراجعة</button>
+        <button class="toggle-btn" data-target="notifications">الرسائل والتنبيهات</button>
+    </aside>
+
+    <!-- المحتوى -->
+    <main class="content">
+
+        <section id="my-children" class="section">
+            <h3>أولادي</h3>
+            <ul>
+                <li>الطالب: محمد علي</li>
+                <li>الطالبة: سارة خالد</li>
+            </ul>
+        </section>
+
+        <section id="child-grades" class="section">
+            <h3>درجات الطلاب</h3>
+            <p>عرض درجات أولادك في المواد المختلفة.</p>
+        </section>
+
+        <section id="child-homework" class="section">
+            <h3>الواجبات</h3>
+            <p>عرض الواجبات المطلوبة من كل طالب.</p>
+        </section>
+
+        <section id="child-reviews" class="section">
+            <h3>جلسات المراجعة</h3>
+            <p>مواعيد جلسات المراجعة القادمة لأولادك.</p>
+        </section>
+
+        <section id="notifications" class="section">
+            <h3>الرسائل والتنبيهات</h3>
+            <p>عرض رسائل الإدارة والمدرسين المتعلقة بأولادك.</p>
+        </section>
+
+    </main>
+</div>
+
+<script src="login.js"></script> <!-- نفس السكربت المشترك -->
+</body>
+</html>
